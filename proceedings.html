@@ -47,7 +47,14 @@
       document.title = (w.workshopName || '') + ' ' + (w.year || '') + ' — Proceedings';
       var heading = document.getElementById('proceedings-heading'); if (heading) heading.textContent = 'Proceedings';
       var intro = document.getElementById('proceedings-intro');
-      if (intro) intro.textContent = w.proceedingsPageIntro || 'All proceedings will be listed below.';
+      if (intro) intro.textContent = w.proceedingsPageIntro || '';
+      var link = w.proceedingsLink;
+      if (link && link.href) {
+        var p = document.createElement('p');
+        p.className = 'proceedings-link';
+        p.innerHTML = '<a href="' + link.href + '" target="_blank" rel="noopener">' + (link.label || link.href) + '</a>';
+        if (intro && intro.parentNode) intro.parentNode.insertBefore(p, intro.nextSibling);
+      }
     })();
   </script>
 </body>

@@ -153,8 +153,10 @@ export interface Workshop {
   /** Optional: sponsor thank-you for Awards page */
   sponsor?: { thankYouText: string; image: string; linkHref?: string };
   venue: VenueInfo;
-  /** Intro text for the Proceedings page (first edition: no papers yet) */
+  /** Intro text for the Proceedings page */
   proceedingsPageIntro?: string;
+  /** Link shown on the Proceedings page (e.g. MICCAI satellite events proceedings) */
+  proceedingsLink?: { label: string; href: string };
   /** Gallery page: placeholder box label (no photos yet) */
   galleryPlaceholderLabel?: string;
   /** Gallery page: photos shown in the grid under the placeholder label */
@@ -552,7 +554,11 @@ export const workshop: Workshop = {
     scheduleLinkLabel: 'MICCAI 2026 Satellite Events - Schedule (PDF)',
     scheduleLinkHref: 'https://conferences.miccai.org/2026/files/downloads/MICCAI2026-Satellite-Events-Program.pdf'
   },
-  proceedingsPageIntro: 'All proceedings will be listed below. This is the first edition of CLiMeM; once the workshop has taken place, accepted papers will appear here.',
+  proceedingsPageIntro: 'Accepted CLiMeM 2026 papers are available in the MICCAI 2026 Satellite Events proceedings:',
+  proceedingsLink: {
+    label: 'MICCAI 2026 Satellite Events Proceedings',
+    href: 'https://papers.miccai.org/miccai-2026-sat/'
+  },
   galleryPlaceholderLabel: 'CLiMeM | MICCAI 2026',
   galleryPhotos: [
     { src: 'images/gallery/gallery-01.jpg', alt: 'Speaker presenting to the CLiMeM audience' },
