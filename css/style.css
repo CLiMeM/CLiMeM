@@ -1314,6 +1314,15 @@ main {
   color: var(--purple-700);
 }
 
+.awards-list .award-winner {
+  margin-top: 0.75rem;
+}
+
+.awards-list .award-winner-authors {
+  color: var(--gray-700);
+  margin-top: 0.25rem;
+}
+
 .awards-list .award-desc {
   font-size: 1.125rem;
   color: var(--gray-700);

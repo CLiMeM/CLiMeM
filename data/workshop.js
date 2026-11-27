@@ -180,14 +180,15 @@
     reviewProcess: 'Each submission will receive at least two reviews. Decisions are made by the organizing committee based on originality, relevance, and clarity. We aim for constructive feedback to support authors.',
     proceedings: 'Accepted papers are planned to be published in the MICCAI 2026 Workshop Proceedings (details to be confirmed with MICCAI).',
     awards: [
-      { name: 'Best Paper Award', description: 'Recognizes the best contributed paper for novelty, impact, and clarity.' },
-      { name: 'Best Presentation Award', description: 'Recognizes the best oral presentation at the workshop.' }
+      {
+        name: 'Best Paper Award',
+        description: 'Recognizes the best contributed paper for novelty, impact, and clarity.',
+        winner: {
+          title: 'Continual Model Merging with Test-Time Adaptation for Whole-Slide Image Analysis',
+          authors: 'Duc-Thanh Le, Doanh C. Bui, Maï K. Nguyen, Khang Nguyen'
+        }
+      }
     ],
-    sponsor: {
-      thankYouText: 'We thank QURIT Lab at BC Cancer and UBC in Vancouver, Canada for sponsoring this workshop.',
-      image: 'sponsers.png',
-      linkHref: 'https://www.bccrc.ca/dept/io-programs/qurit/'
-    },
     venue: {
       title: 'MICCAI 2026',
       description: 'CLiMeM will be held on Sunday, September 27, 2026, 8:00 AM–12:30 PM, at Strasbourg Convention Center, Strasbourg, France, during MICCAI 2026 (Sept. 27–Oct. 1, 2026). Room: Londrezs 1 (G). Registration follows the main conference program.',

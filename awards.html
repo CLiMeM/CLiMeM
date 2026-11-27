@@ -57,7 +57,11 @@
       var el = document.getElementById('awards-list');
       if (el && list.length) {
         el.innerHTML = list.map(function (a) {
-          return '<li><span class="award-name">' + (a.name || '') + ' (TBA)</span><div class="award-desc">' + (a.description || '') + '</div></li>';
+          var winnerHtml = a.winner
+            ? '<div class="award-winner"><strong>Winner:</strong> ' + (a.winner.title || '') + '<div class="award-winner-authors">' + (a.winner.authors || '') + '</div></div>'
+            : '';
+          var tba = a.winner ? '' : ' (TBA)';
+          return '<li><span class="award-name">' + (a.name || '') + tba + '</span><div class="award-desc">' + (a.description || '') + '</div>' + winnerHtml + '</li>';
         }).join('');
       }
       var sponsor = w.sponsor;
