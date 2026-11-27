@@ -33,6 +33,7 @@
           <span id="gallery-placeholder-label" class="gallery-placeholder-label">CLiMeM | MICCAI 2026</span>
         </a>
       </div>
+      <ul class="gallery-grid" id="gallery-grid"></ul>
     </div>
   </main>
 
@@ -53,6 +54,13 @@
       var heading = document.getElementById('gallery-heading'); if (heading) heading.textContent = 'Gallery';
       var label = document.getElementById('gallery-placeholder-label');
       if (label && w.galleryPlaceholderLabel) label.textContent = w.galleryPlaceholderLabel;
+      var grid = document.getElementById('gallery-grid');
+      var photos = w.galleryPhotos || [];
+      if (grid && photos.length) {
+        grid.innerHTML = photos.map(function (p) {
+          return '<li class="gallery-item"><a href="' + p.src + '" target="_blank" rel="noopener"><img src="' + p.src + '" alt="' + (p.alt || '') + '" loading="lazy"></a></li>';
+        }).join('');
+      }
     })();
   </script>
 </body>

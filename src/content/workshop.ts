@@ -155,6 +155,8 @@ export interface Workshop {
   proceedingsPageIntro?: string;
   /** Gallery page: placeholder box label (no photos yet) */
   galleryPlaceholderLabel?: string;
+  /** Gallery page: photos shown in the grid under the placeholder label */
+  galleryPhotos?: { src: string; alt: string }[];
   faq: FaqItem[];
   contact: ContactInfo;
   /** Nav and UI wiring — derived from workshop or explicit */
@@ -549,6 +551,14 @@ export const workshop: Workshop = {
   },
   proceedingsPageIntro: 'All proceedings will be listed below. This is the first edition of CLiMeM; once the workshop has taken place, accepted papers will appear here.',
   galleryPlaceholderLabel: 'CLiMeM | MICCAI 2026',
+  galleryPhotos: [
+    { src: 'images/gallery/gallery-01.jpg', alt: 'Speaker presenting to the CLiMeM audience' },
+    { src: 'images/gallery/gallery-02.jpg', alt: 'Speaker presenting a Why Continual Learning slide' },
+    { src: 'images/gallery/gallery-03.jpg', alt: 'Audience during a CLiMeM talk' },
+    { src: 'images/gallery/gallery-04.jpg', alt: 'Workshop attendees in the session room' },
+    { src: 'images/gallery/gallery-05.jpg', alt: 'Invited speaker presenting at CLiMeM' },
+    { src: 'images/gallery/gallery-06.jpg', alt: 'Best Paper Award certificate for CLiMeM 2026' }
+  ],
   faq: [
     { q: 'What is the workshop format?', a: 'Half-day workshop on Sunday, September 27, 2026, 8:00 AM–12:30 PM, room Londrezs 1 (G), with invited talks and contributed paper sessions. See the MICCAI 2026 Satellite Events schedule (PDF) on the Venue or Workshop Program page.' },
     { q: 'Do I need to register for MICCAI to attend?', a: 'Yes. Workshop attendance requires registration for MICCAI 2026. Please register through the main conference website.' },
